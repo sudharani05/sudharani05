@@ -18,15 +18,14 @@ I have experience in manual and automation testing, developing and executing tes
 - Page Object Model (POM)
 - Data-Driven Testing
 - Reusable Test Methods
-- Test Automation Frameworks
 - Playwright Test Runner
 - Fixtures and Assertions
 
 ### API Testing
-- Postman
 - Playwright API Testing
+- Postman
 - API Request and Response Validation
-- GET, POST, PUT and DELETE methods
+- GET, POST, PUT and DELETE Methods
 - Status Code Validation
 
 ### Manual Testing
@@ -59,14 +58,16 @@ I have experience in manual and automation testing, developing and executing tes
 
 ### Playwright & TypeScript Automation
 - Browser automation using Playwright and TypeScript.
+- Page Object Model implementation.
 - Locators and browser interactions.
 - Handling alerts, frames and multiple windows.
+- API automation using Playwright.
 - JavaScript and TypeScript programming exercises.
 
 **Repository:** https://github.com/sudharani05/datatypes
 
 ## 📚 Currently Improving
-- Playwright Automation
+- Advanced Playwright Automation
 - API Automation
 - Framework Design and Implementation
 - CI/CD Integration
