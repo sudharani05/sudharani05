@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi, I'm Sudha Rani Paladugu 👋
 
-<!--
-**sudharani05/sudharani05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### QA Automation Engineer | Playwright | TypeScript | JavaScript
 
-Here are some ideas to get you started:
+I am a QA professional with 3 years of software testing experience, including 2 years of professional experience with Playwright automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have experience in manual and automation testing, developing and executing test scripts, identifying defects, and ensuring software quality through functional, regression, integration and end-to-end testing.
+
+## 🛠️ Technical Skills
+
+### Automation Testing
+- Playwright
+- TypeScript
+- JavaScript
+- Selenium
+
+### Automation Frameworks & Design Patterns
+- Page Object Model (POM)
+- Data-Driven Testing
+- Reusable Test Methods
+- Test Automation Frameworks
+- Playwright Test Runner
+- Fixtures and Assertions
+
+### API Testing
+- Postman
+- Playwright API Testing
+- API Request and Response Validation
+- GET, POST, PUT and DELETE methods
+- Status Code Validation
+
+### Manual Testing
+- Functional Testing
+- Regression Testing
+- Integration Testing
+- End-to-End Testing
+- Smoke Testing
+- Sanity Testing
+- Positive and Negative Testing
+
+### Tools & Technologies
+- Azure DevOps
+- Git & GitHub
+- GitHub Actions
+- CI/CD
+- Jira
+- Allure Reports
+- Visual Studio Code
+
+### Programming Concepts
+- Object-Oriented Programming (OOP)
+- Classes and Objects
+- Inheritance
+- Abstraction
+- Interfaces
+- Method Overloading and Overriding
+
+## 💻 Projects
+
+### Playwright & TypeScript Automation
+- Browser automation using Playwright and TypeScript.
+- Locators and browser interactions.
+- Handling alerts, frames and multiple windows.
+- JavaScript and TypeScript programming exercises.
+
+**Repository:** https://github.com/sudharani05/datatypes
+
+## 📚 Currently Improving
+- Playwright Automation
+- API Automation
+- Framework Design and Implementation
+- CI/CD Integration
+- Automation Reporting
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/sudha-rani-paladugu-9a48b1440
+- GitHub: https://github.com/sudharani05
+
+📍 Auckland, New Zealand
+
+Thanks for visiting my profile!
